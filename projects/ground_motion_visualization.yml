@@ -1,0 +1,29 @@
+title: Ground Motion Visualization
+author: ["Sophia Parafina, EarthScope Consortium"]
+github: https://github.com/EarthScope/GeoLab-learning-hub/tree/main/ground_motion_visualization
+maintainer contact: help@earthscope.org
+thumbnail: https://github.com/EarthScope/GeoLab-learning-hub/blob/main/ground_motion_visualization/docs/gmv_frame.png?raw=true
+summary: >
+  Make a Ground Motion Visualization (GMV), a map animation in which each seismic station is a dot coloured by its
+  vertical ground motion, and watch the waves from the 2020 M 7.8 Alaska Peninsula earthquake sweep across Alaska.
+description: >
+  This notebook uses the IRIS DMC gmv toolkit to make a Ground Motion Visualization of the M 7.8 Alaska Peninsula
+  (Simeonof) earthquake of 22 July 2020, recorded by the Alaska Regional Network (AK). Each station is drawn as a dot
+  that turns red as the ground moves up and blue as it moves down, so the animation shows seismic waves travelling
+  through a real network.
+
+
+  The notebook explores the toolkit's parameters, then repeats its processing step by step: instrument response
+  removal, magnitude-dependent band-pass filtering, normalization, the pre-event noise check and the
+  amplitude-to-colour mapping. It then runs the toolkit to render the full movie and plays it in the notebook. The
+  bundled copy of the toolkit is fixed to run on today's software and services. A run takes a few minutes and needs
+  internet access to the EarthScope (IRIS) FDSN web services.
+launch_link: https://geolab.earthscope.cloud/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FEarthScope%2FGeoLab-learning-hub&urlpath=lab%2Ftree%2FGeoLab-learning-hub%2Fground_motion_visualization%2Fgmv_ground_motion_example.ipynb&branch=main
+tags: [seismology, ground motion, earthquakes, visualization, ObsPy]
+type: [notebook]
+difficulty: intermediate
+time_commitment: 30 minutes
+recommended_image: geolab_base
+recommended_resource_allocation: 4GB
+citation: "Trabant, C., A. R. Hutko, M. Bahavar, R. Karstens, T. Ahern, and R. Aster (2012), Data Products at the IRIS DMC: Stepping Stones for Research and Other Applications, Seismological Research Letters, 83(5), 846–854, https://doi.org/10.1785/0220120032"
+last_updated: 2026-12-04
