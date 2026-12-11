@@ -1,0 +1,30 @@
+title: Accessing EarthScope Open Data in AWS
+author: ["Chad Trabant, EarthScope Consortium"]
+github: https://github.com/EarthScope/geolab-tutorials/tree/main/seismic
+maintainer contact: help@earthscope.org
+thumbnail: https://github.com/EarthScope/geolab-tutorials/blob/main/seismic/seismic_data_thumb.png?raw=true
+summary: >
+  Read miniSEED waveforms directly from EarthScope's open-data bucket on AWS S3, then use that cloud
+  access to plot earthquake data, and to measure how seismic stations across the Gulf Coast recorded ground shaking from Hurricane
+  Isaac.
+description: >
+  This notebook shows how to read seismic data straight out of cloud storage instead of downloading it
+  first. Part 1 streams and plots one hour of miniSEED data recorded at station PFO during the 2010 M 8.8
+  Maule, Chile earthquake, reading it directly from the public `earthscope-geophysical-data` S3 bucket
+  with `pymseed` and `fsspec`/`s3fs`.
+
+
+  Part 2 puts that access pattern to work at scale: it discovers roughly 80 USArray Transportable Array
+  (TA) stations along the Gulf Coast using the EarthScope station web service, then streams and computes
+  1-minute RMS ground motion for each station over five days spanning Hurricane Isaac's 2012 landfall,
+  reading on the order of 14 GB of data directly from cloud storage. The resulting RMS values reveal the
+  seismic signature of the storm moving across the network, connecting to published research on detecting
+  tropical cyclones with seismic instruments.
+launch_link: https://geolab.earthscope.cloud/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2FEarthScope%2Fgeolab-tutorials&urlpath=lab%2Ftree%2Fgeolab-tutorials%2Fseismic%2Fopen-data-calculate-RMS.ipynb&branch=main
+tags: [data_access, aws, s3, cloud_computing, seismology, miniseed, ambient_noise]
+type: [notebook]
+difficulty: intermediate
+time_commitment: 30 minutes
+recommended_image: geolab_base
+recommended_resource_allocation: 7GB RAM
+last_updated: 2026-11-30
