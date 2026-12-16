@@ -2,7 +2,7 @@ title: Accessing EarthScope Open Data in AWS
 author: ["Chad Trabant, EarthScope Consortium"]
 github: https://github.com/EarthScope/geolab-tutorials/tree/main/seismic
 maintainer contact: help@earthscope.org
-thumbnail: https://github.com/EarthScope/geolab-tutorials/blob/main/seismic/seismic_data_thumb.png?raw=true
+thumbnail: https://github.com/EarthScope/geolab-tutorials/blob/main/seismic/Isaac-track-with-TAsites.png?raw=true
 summary: >
   Read miniSEED waveforms directly from EarthScope's open-data bucket on AWS S3, then use that cloud
   access to plot earthquake data, and to measure how seismic stations across the Gulf Coast recorded ground shaking from Hurricane
